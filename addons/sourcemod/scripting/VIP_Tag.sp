@@ -20,7 +20,7 @@ public Plugin myinfo =
 	name = "[VIP] Tag",
 	author = "R1KO, maxime1907",
 	description = "Gives a default VIP tag to VIPs",
-	version = "1.0.7",
+	version = "1.0.8",
 	url = ""
 };
 
